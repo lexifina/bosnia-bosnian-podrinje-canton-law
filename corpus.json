@@ -1,0 +1,17 @@
+{
+ "corpus": "ba/federation/bosnian-podrinje-canton/acts",
+ "path": "bosnia-and-herzegovina/federation/bosnian-podrinje-canton/acts",
+ "acts": 33,
+ "future_branch": "buducnost",
+ "publisher": "Bosansko-podrinjski kanton Goražde (bpkg.gov.ba)",
+ "name": "Bosnian-Podrinje Canton Goražde",
+ "code": "BA-05",
+ "language": "bs",
+ "coverage": "33 acts, 33 dated versions from 2014-01-25 to 2026-06-12; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2014-01-25",
+ "record_to": "2026-11-10",
+ "checked_on": "2026-11-10",
+ "record_note": "Publisher: Bosansko-podrinjski kanton Goražde (bpkg.gov.ba).",
+ "in_force_trailer": "In-force"
+}
